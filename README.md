@@ -2,7 +2,7 @@
 
 *I build fast, clean, user-first web apps using Next.js, TypeScript, and related technologies.*
 
-🌐 [**Visit my website**](https://miladjoodi.github.io/)
+🌐 [**Portfolio**](https://miladjoodi.github.io/)
 
 ---
 
