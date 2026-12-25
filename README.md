@@ -9,9 +9,9 @@
 #### Front-End:
 
 **React.js · Next.js · TypeScript · JavaScript**
-Tailwind CSS · shadcn/ui · Sass · Framer Motion
-React Query · Zustand · REST APIs · WebSockets · Socket.io
-Auth.js · OAuth · JWT · React Hook Form · Zod
+Tailwind CSS · shadcn/ui · Sass · Framer Motion 
+React Query · Zustand · REST APIs · WebSockets · Socket.io 
+Auth.js · OAuth · JWT · React Hook Form · Zod 
 PWA · i18next · D3.js · Chart.js
 
 #### Back-End & Tools:
